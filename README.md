@@ -52,6 +52,23 @@ Log
 | [Regular Progress update](minutes/2026/10_Aug_2026.md) | 1h | 10<sup>th</sup> Aug 2026 |
 | [Regular Progress update](minutes/2026/11_Aug_2026.md) | 2h | 11<sup>th</sup> Aug 2026 |
 | [Regular Progress update](minutes/2026/13_Aug_2026.md) | 2h | 13<sup>th</sup> Aug 2026 |
+| [Regular Progress update](minutes/2026/14_Aug_2026.md) | 1h | 14<sup>th</sup> Aug 2026 |
+| [Regular Progress update](minutes/2026/21_Aug_2026.md) | 1h | 21<sup>st</sup> Aug 2026 |
+| [Regular Progress update](minutes/2026/28_Aug_2026.md) | 1h | 28<sup>th</sup> Aug 2026 |
+| [Regular Progress update](minutes/2026/04_Sep_2026.md) | 1h | 04<sup>th</sup> Sep 2026 |
+| [Regular Progress update](minutes/2026/11_Sep_2026.md) | 1h | 11<sup>th</sup> Sep 2026 |
+| [Regular Progress update](minutes/2026/18_Sep_2026.md) | 1h | 18<sup>th</sup> Sep 2026 |
+| [Regular Progress update](minutes/2026/25_Sep_2026.md) | 1h | 25<sup>th</sup> Sep 2026 |
+| [Regular Progress update](minutes/2026/02_Oct_2026.md) | 1h | 02<sup>nd</sup> Oct 2026 |
+| [Regular Progress update](minutes/2026/09_Oct_2026.md) | 1h | 09<sup>th</sup> Oct 2026 |
+| [Regular Progress update](minutes/2026/16_Oct_2026.md) | 1h | 16<sup>th</sup> Oct 2026 |
+| [Regular Progress update](minutes/2026/23_Oct_2026.md) | 1h | 23<sup>rd</sup> Oct 2026 |
+| [Regular Progress update](minutes/2026/30_Oct_2026.md) | 1h | 30<sup>th</sup> Oct 2026 |
+| [Regular Progress update](minutes/2026/06_Nov_2026.md) | 1h | 06<sup>th</sup> Nov 2026 |
+| [Regular Progress update](minutes/2026/13_Nov_2026.md) | 1h | 13<sup>th</sup> Nov 2026 |
+| [Regular Progress update](minutes/2026/20_Nov_2026.md) | 1h | 20<sup>th</sup> Nov 2026 |
+| [Regular Progress update](minutes/2026/27_Nov_2026.md) | 1h | 27<sup>th</sup> Nov 2026 |
+| [Regular Progress update](minutes/2026/04_Dec_2026.md) | 1h | 04<sup>th</sup> Dec 2026 |
 
 
 
