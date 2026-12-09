@@ -104,7 +104,7 @@ Holidays
    | 08/12/2026 | 08/12/2026 | 08/12/2026-08/12/2026 |  1             | 
 
    * Days off remaining from last year: 0
-   * Days off remaining this year: 26 (27 in total)
+   * Days off remaining this year: 25 (27 in total)
   
 * [Bank holidays](https://www.gov.uk/bank-holidays)
 * [KCL closure days](https://self-service.kcl.ac.uk/article/KA-01444/en-us)
