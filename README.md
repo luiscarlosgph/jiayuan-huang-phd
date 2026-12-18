@@ -71,6 +71,8 @@ Log
 | [Regular Progress update](minutes/2026/04_Dec_2026.md) | 1h | 04<sup>th</sup> Dec 2026 |
 | [Regular Progress update](minutes/2026/10_Dec_2026.md) | 1h| 10<sup>th</sup> Dec 2026 |
 | [Regular Progress update](minutes/2026/11_Dec_2026.md) | 1h| 11<sup>th</sup> Dec 2026 |
+| [Regular Progress update](minutes/2026/17_Dec_2026.md) | 1h| 17<sup>th</sup> Dec 2026 |
+| [Regular Progress update](minutes/2026/18_Dec_2026.md) | 1h| 18<sup>th</sup> Dec 2026 |
 
 
 
