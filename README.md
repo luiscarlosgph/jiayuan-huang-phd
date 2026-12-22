@@ -105,10 +105,11 @@ Holidays
    | -----------| ---------- | --------------------- | -------------- |
    | 15/02/2026 | 15/02/2026 | 5/02/2026-5/02/2026   |  1             |
    | 18/05/2026 | 22/05/2026 | 18/05/2026-22/05/2026 |  5             |
-   | 08/12/2026 | 08/12/2026 | 08/12/2026-08/12/2026 |  1             | 
+   | 08/12/2026 | 08/12/2026 | 08/12/2026-08/12/2026 |  1             |
+   | 22/12/2026 | 23/12/2026 | 22/12/2026-23/12/2026 |  2             | 
 
    * Days off remaining from last year: 0
-   * Days off remaining this year: 20 (27 in total)
+   * Days off remaining this year: 18 (27 in total)
   
 * [Bank holidays](https://www.gov.uk/bank-holidays)
 * [KCL closure days](https://self-service.kcl.ac.uk/article/KA-01444/en-us)
