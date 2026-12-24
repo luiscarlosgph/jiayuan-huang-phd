@@ -95,7 +95,7 @@ Holidays
 * **2025**:
    | Start date | End date | Which days off? | Number of days off |
    | -----------| -------- | ----------- | -------------- |
-   | DD/MM/YYYY | DD/MM/YYYY | DD/MM/YYYY-D/MM/YYYY | XX |
+   
    
    * Started PhD in 1st Oct 2025.
    * Days off remaining this year: 5 (5 in total).
